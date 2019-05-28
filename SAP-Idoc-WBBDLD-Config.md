@@ -19,4 +19,19 @@ This is a guide for setting up WBBDLD as method for POS-outbound from SAP to Jun
 * Create a profile named ZJP
 
 
+## 4 Set up partner profile
+* Go to tcode WE20
+* Expand tree "Partner type KU"
+* Choose a store and go to edit mode. 
+* Add a entry in outbound parameters: 
+> Message type: WBBDLD  
+> Receiver port: JUNIPER  
+> Output mode: Collect idocs  
+> Basic type: WBBDLD06  
+> Cancel Proccessing after Syntax Error: Yes  
+* Repeat for all stores
+
+
+
+
 
