@@ -9,28 +9,19 @@ To allow the SAP system to access the Juniper Server you must set up a RFC conne
 * Do a connection test to verify that you are able to reach the server.
 * Save
 
-## 2 Create package
-Create a customer package. Here all Juniper-POS related objects will be stored.
-
+## 2 Create a development package
 * Go to tcode SE80
-* Create a package named ZJUNIPER_POS
+* Create package ZJUNIPER_POS
 
-## 3 Create Idoc handler class 
-* Go to tcode SE24
-* Create a class named ZCL_JUNIPER_IDOC_TO_REST
-* Source code: [here](https://github.com/juniper-pos/juniper/blob/master/abap/zcl_juniper_idoc_to_rest)
+## 3 Create/Import Z-development objects
+Import the all the contents of NUGG_JUNIPER-POS.nugg. You can find it [here](https://github.com/juniper-pos/juniper/tree/master/abap). This contains all ABAP development needed to connect to Juniper POS using WBBDLD. Feel free to modify the source code to match your needs.  
 
-## 4 Create a function group
-* Go to SE37 
-* Create a function group named ZJUNIPER_POS
+For instructions on how to import .NUGG files into your SAP-system, go [here](https://wiki.scn.sap.com/wiki/display/ABAP/SAPlink).  
+Also install  plugins for SAPLINK from [here](https://app.assembla.com/spaces/saplink-plugins/subversion/source/HEAD/build) so you are able to import all objects. 
 
-## 5 Create function module for handling IDOC to Rest API
-* Go to SE37 
-* Create a function module named Z_JP_SEND_IDOC_VIA_REST (add to function group ZJUNIPER_POS)
-* Enter parameter (under "Tables"): I_EDIDC like EDIDC
-* Source code: [here](https://github.com/juniper-pos/juniper/blob/master/abap/Z_JP_SEND_IDOC_VIA_REST)
 
-## 6 Ports in IDoc processing
+
+## 4 Ports in IDoc processing
 
 * Go to tcode WE21
 * Choose ABAP-PI and press creat
@@ -38,13 +29,13 @@ Create a customer package. Here all Juniper-POS related objects will be stored.
 * Enter description (optional)
 * Enter Function module Z_JP_SEND_IDOC_VIA_REST
 
-## 8 Create logical system
+## 5 Create logical system
 * Go to BD54
 * Create a new entry:
 > Logical system: JUNIPER  
 > Name: Juniper-POS
 
-## 7 Create Distribution profile
+## 6 Create Distribution profile
 * Go to tcode BD64 
 * Edit mode
 * Create model view:
