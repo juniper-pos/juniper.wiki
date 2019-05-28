@@ -28,19 +28,7 @@ Create a customer package. Here all Juniper-POS related objects will be stored.
 * Go to SE37 
 * Create a function module named Z_JP_SEND_IDOC_VIA_REST (add to function group ZJUNIPER_POS)
 * Enter parameter (under "Tables"): I_EDIDC like EDIDC
-* Source code:
-
-`FUNCTION Z_JP_SEND_IDOC_VIA_REST .  `  
-`*"--------------------------------------------------------------------  `  
-`*"*"Local Interface:  `  
-`*"  TABLES  `  
-`*"      I_EDIDC STRUCTURE  EDIDC  `  
-`*"--------------------------------------------------------------------  `  
- `" Process IDOCs  `  
-  `NEW zcl_juniper_idoc_to_rest( )->process_idocs( it_edidc = i_edidc[] ).  `  
-    
-`ENDFUNCTION.  `  
-
+* Source code: [here](https://github.com/juniper-pos/juniper/blob/master/abap/Z_JP_SEND_IDOC_VIA_REST)
 
 ## 2 Function module 
 
