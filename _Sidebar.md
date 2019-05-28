@@ -1,1 +1,1 @@
-Dette er sidebar
+Navigate to wiki to learn more about Juniper-POS!
