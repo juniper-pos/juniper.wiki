@@ -24,7 +24,7 @@ Also install  plugins for SAPLINK from [here](https://app.assembla.com/spaces/sa
 ## 4 Ports in IDoc processing
 
 * Go to tcode WE21
-* Choose ABAP-PI and press creat
+* Choose ABAP-PI and press create
 * Enter name of port: JUNIPER
 * Enter description (optional)
 * Enter Function module Z_JP_SEND_IDOC_VIA_REST
