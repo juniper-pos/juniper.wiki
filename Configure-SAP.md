@@ -38,3 +38,20 @@ Create a customer package. Here all Juniper-POS related objects will be stored.
 * Enter description (optional)
 * Enter Function module Z_JP_SEND_IDOC_VIA_REST
 
+## 8 Create logical system
+* Go to BD54
+* Create a new entry:
+> Logical system: JUNIPER  
+> Name: Juniper-POS
+
+## 7 Create Distribution profile
+* Go to tcode BD64 
+* Edit mode
+* Create model view:
+> Short text: Juniper-POS  
+> Technical name: JUNIPER
+
+
+ 
+
+
