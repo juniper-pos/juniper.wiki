@@ -43,13 +43,13 @@ This is a guide for setting up WBBDLD as method for POS-outbound from SAP to Jun
 * Source code [here](https://github.com/juniper-pos/juniper/blob/master/abap/zcl_juniper_wbbdld_outbound)
 
 
-## 6 Maintain ZJP_IDOC_SENDER
+## 7 Maintain ZJP_IDOC_SENDER
 * Add a new entry in table ZJP_IDOC_SENDER
 > MESTYP: WBBDLD  
 > RCVPOR: JUNIPER  
 > IMPL_CLASS: ZCL_JUNIPER_WBBDLD_OUTBOUND  
 
-## 7 Maintain POS settings for store
+## 8 Maintain POS settings for store
 * Go to tcode WB02
 * Choose tab POS
 > POS Outbound profile: ZJP  
