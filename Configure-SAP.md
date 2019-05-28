@@ -18,7 +18,7 @@ Create a customer package. Here all Juniper-POS related objects will be stored.
 ## Create Idoc handler class 
 * Go to tcode SE24
 * Create a class named ZCL_JUNIPER_IDOC_TO_REST
-* Source code: here
+* Source code: [here](abap/zcl_juniper_idoc_to_rest)
 
 ## 3 Create a function group
 * Go to SE37 
