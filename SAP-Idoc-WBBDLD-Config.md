@@ -37,19 +37,13 @@ This is a guide for setting up WBBDLD as method for POS-outbound from SAP to Jun
 > Cancel Proccessing after Syntax Error: Yes  
 * Repeat for all stores
 
-## 6 Create handler class for WBBDLD idoc
-* Go to tcode SE24
-* Create class named ZCL_JUNIPER_WBBDLD_OUTBOUND
-* Source code [here](https://github.com/juniper-pos/juniper/blob/master/abap/zcl_juniper_wbbdld_outbound)
-
-
-## 7 Maintain ZJP_IDOC_SENDER
+## 6 Maintain ZJP_IDOC_SENDER
 * Add a new entry in table ZJP_IDOC_SENDER
 > MESTYP: WBBDLD  
 > RCVPOR: JUNIPER  
 > IMPL_CLASS: ZCL_JUNIPER_WBBDLD_OUTBOUND  
 
-## 8 Maintain POS settings for store
+## 7 Maintain POS settings for store
 * Go to tcode WB02
 * Choose tab POS
 > POS Outbound profile: ZJP  
