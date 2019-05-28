@@ -18,8 +18,14 @@ This is a guide for setting up WBBDLD as method for POS-outbound from SAP to Jun
 * Go to SPRO->Sales and Distribution ->POS Interface -> OutBound -> Maintain Profile for POS OutBound
 * Create a profile named ZJP
 
+## 4 Create assortment list profile
+* Go to SPRO->Logistics - General ->Assortment -> Assortment List -> Maintain Profile for Assortment Lists
+* Create a profile named ZJP
+* Important parameters:
+> AL applic. mode: 3  
+> Cond. type group: ZJP  
 
-## 4 Set up partner profile
+## 5 Set up partner profile
 * Go to tcode WE20
 * Expand tree "Partner type KU"
 * Choose a store and go to edit mode. 
