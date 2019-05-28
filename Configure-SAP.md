@@ -15,27 +15,29 @@ Create a customer package. Here all Juniper-POS related objects will be stored.
 * Go to tcode SE80
 * Create a package named ZJUNIPER_POS
 
+## Create Idoc handler class 
+* Go to tcode SE24
+
 ## 3 Create a function group
 * Go to SE37 
 * Create a function group named ZJUNIPER_POS
 
-## Create function module for handling IDOC to Rest API
+## 4 Create function module for handling IDOC to Rest API
 * Go to SE37 
 * Create a function module named Z_JP_SEND_IDOC_VIA_REST (add to function group ZJUNIPER_POS)
 * Enter parameter (under "Tables"): I_EDIDC like EDIDC
 * Source code:
-`FUNCTION Z_JP_SEND_IDOC_VIA_REST .
-*"--------------------------------------------------------------------
-*"*"Local Interface:
-*"  TABLES
-*"      I_EDIDC STRUCTURE  EDIDC
-*"--------------------------------------------------------------------
- " Process IDOCs
-  NEW zcl_juniper_idoc_to_rest( )->process_idocs( it_edidc = i_edidc[] ).
 
-ENDFUNCTION.`
-
-
+`FUNCTION Z_JP_SEND_IDOC_VIA_REST .  `  
+`*"--------------------------------------------------------------------  `  
+`*"*"Local Interface:  `  
+`*"  TABLES  `  
+`*"      I_EDIDC STRUCTURE  EDIDC  `  
+`*"--------------------------------------------------------------------  `  
+ `" Process IDOCs  `  
+  `NEW zcl_juniper_idoc_to_rest( )->process_idocs( it_edidc = i_edidc[] ).  `  
+    
+`ENDFUNCTION.  `  
 
 
 ## 2 Function module 
