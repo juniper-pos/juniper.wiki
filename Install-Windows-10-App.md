@@ -1,4 +1,4 @@
-1. Innstall JuniperPOS application
+1. Install JuniperPOS application
 2. Run Powershell as Administrator  
 3. Command: `Get-AppxPackage *JUNIPER*`  
 4. PackageFamilyName will appear in the list, copy this for next step.
