@@ -3,8 +3,8 @@
 
 2. Install JuniperPOS application from the appx-file. To enable the Windows 10 App to communicate trough localhost on the computer the following steps are required:
 
-3. Run Powershell as Administrator  
-4. Command: `Get-AppxPackage *JUNIPER*`  
-5. PackageFamilyName will appear in the list, copy this for next step.
-6. Run CMD as administrator, and type command: `checknetisolation loopbackexempt -a -n=<PackageFamilyName>`  
+* Run Powershell as Administrator  
+* Command: `Get-AppxPackage *JUNIPER*`  
+* PackageFamilyName will appear in the list, copy this for next step.
+* Run CMD as administrator, and type command: `checknetisolation loopbackexempt -a -n=<PackageFamilyName>`  
 
