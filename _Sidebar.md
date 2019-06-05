@@ -1,1 +1,1 @@
-Navigate to wiki to learn more about Juniper-POS!
+Navigate to wiki to learn more about Ju## # niperPOS!
