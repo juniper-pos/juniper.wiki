@@ -1,0 +1,1 @@
+1. Assign user to a store via User ->  Custom
