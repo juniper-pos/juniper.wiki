@@ -1,3 +1,7 @@
+# Requirements 
+* Windows 10
+* Java
+* QZ Tray (version. 2x)
 
 
 1. Download and install the latest version of QZ Tray. You can download it [here](https://qz.io/download/). You will be prompted to install Java during the install of QZ Tray if it is not on the computer.
